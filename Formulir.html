@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <head>
+    <body>
+    <header>
+    <h1>Formulir Pendaftaran</h1>
+    </header>
+
+    <section>
+        <form action="/sumbit" method="post">
+            <table>
+                <!-- Nama Lengkap -->
+                 <tr>
+                    <td><label for="name">Nama:</label></td>
+                    <td>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Masukkan nama lengkap Anda"
+                        required
+                    />
+                    </td>
+                </tr>
+                    <!-- Email -->
+                    <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Masukkan email Anda"
+                        required
+                    />
+                    </td>
+                    </tr>
+
+                    <!-- input tanggal lahir -->
+                    <tr>
+                    <td><label for="dob">Tanggal Lahir:</label></td>
+                    <td><input type="date" id="dob" name="dob> required /></td>
+                    </tr>
+
+                    <!-- input warna favorit -->
+                    <tr>
+                    <td><label for="favcolor">Warna Favorit:</label></td>
+                    <td>
+                    <input type="color" id="color" name=" favcolor" value="#ff0000" />
+                     </td>
+                    </tr>
+
+                    <!-- input jenis kelamin -->
+                     <tr>
+                    <td><label><Jenis Kelamin:</label></td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="male" />
+                        <label for="male">Laki-laki</label>
+                        <input type="radio" id="female" name="gender" value="female" />
+                        <label for="female">Perempuan</label>
+                        <td>
+                        </tr>
+
+                    <!-- input telepon -->
+                    <tr>
+                    <td><label for="phone">Telepon:</label></td>
+                        <td>
+                        <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Masukkan nomor telepon Anda"
+                        required
+                        />
+                        </td>
+                    </tr>
+
+                    <!-- textarea Pesan -->
+                    <tr>
+                    <td><label for="message">Pesan:</label></td>
+                    <td><textarea id="message" name="message" rows="4" cols="50"></textarea></td>
+                    </tr>
+
+                    <!-- tombol submit -->
+                    <tr>
+                    <td colspan="2" align="center"><input type="submit" value="Kirim" /></td>   
+                    </tr>
+                    </table>
+                    </form>
+                    </section>
+                    </body>
+                    </html>
